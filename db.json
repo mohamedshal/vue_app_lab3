@@ -1,0 +1,106 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Cozy Sneakers",
+      "title": "Cozy Sneakers",
+      "description": "Ultra-comfortable sneakers perfect for all-day wear with premium cushioning and breathable materials.",
+      "price": 120,
+      "discount": 20,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "imageAlt": "Cozy Sneakers",
+      "badge": "NEW",
+      "stock": 0,
+      "tags": [
+        "Fashion",
+        "Casual",
+        "Sport"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Premium Backpack",
+      "title": "Premium Backpack",
+      "description": "Durable and stylish backpack with multiple compartments and ergonomic design for travel and work.",
+      "price": 85,
+      "discount": 10,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "imageAlt": "Premium Backpack",
+      "badge": "HOT",
+      "stock": 0,
+      "tags": [
+        "Travel",
+        "Work",
+        "Practical"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Running Watch",
+      "title": "Running Watch",
+      "description": "Advanced fitness tracker with GPS, heart rate monitoring, and multiple sports modes.",
+      "price": 250,
+      "discount": 30,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80",
+      "imageAlt": "Running Watch",
+      "badge": "FEATURED",
+      "stock": 6,
+      "tags": [
+        "Electronics",
+        "Fitness",
+        "Tech"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Wireless Earbuds",
+      "title": "Wireless Earbuds",
+      "description": "Premium sound quality with active noise cancellation and 24-hour battery life.",
+      "price": 150,
+      "discount": 25,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80",
+      "imageAlt": "Wireless Earbuds",
+      "badge": "TRENDING",
+      "stock": 0,
+      "tags": [
+        "Audio",
+        "Wireless",
+        "Premium"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Yoga Mat",
+      "title": "Yoga Mat",
+      "description": "Non-slip yoga mat with superior grip and comfort for all types of yoga practices.",
+      "price": 45,
+      "discount": 5,
+      "image": "https://images.unsplash.com/photo-1506126613409-eca07ce68773?auto=format&fit=crop&w=900&q=80",
+      "imageAlt": "Yoga Mat",
+      "badge": null,
+      "stock": 13,
+      "tags": [
+        "Fitness",
+        "Wellness",
+        "Sport"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Smart Water Bottle",
+      "title": "Smart Water Bottle",
+      "description": "IoT-enabled water bottle that tracks hydration and syncs with fitness apps.",
+      "price": 65,
+      "discount": 15,
+      "image": "https://images.unsplash.com/photo-1602143407151-7e36dd5f5914?auto=format&fit=crop&w=900&q=80",
+      "imageAlt": "Smart Water Bottle",
+      "badge": "NEW",
+      "stock": 12,
+      "tags": [
+        "Tech",
+        "Health",
+        "Smart"
+      ]
+    }
+  ]
+}
